@@ -1,5 +1,11 @@
 # @qtsurfer/indicators-pro
 
+## 0.8.5
+
+### Patch Changes
+
+- [#35](https://github.com/QTSurfer/indicators-pro-ts/pull/35) [`f1eaf11`](https://github.com/QTSurfer/indicators-pro-ts/commit/f1eaf11d4981c992257beca9633f0a4d5985a9f4) Thanks [@mrmx](https://github.com/mrmx)! - Test against `@qtsurfer/indicators` and `@qtsurfer/core` 0.22.0, and regenerate the reference values of Connors RSI with `sma = true` from the Java engine. With 0.22.0 installed, the simple averages of that RSI slide over the period, so Connors RSI with `sma = true` gives different values than with 0.21.0 and before; the default (Wilder's averages) does not change. The peer range is the same.
+
 ## 0.8.4
 
 ### Patch Changes
