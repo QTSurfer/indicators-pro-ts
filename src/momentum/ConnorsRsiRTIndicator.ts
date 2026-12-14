@@ -13,9 +13,9 @@ import { AbstractRTIndicator, RsiRTIndicator } from "@qtsurfer/indicators";
  * the last `rankPeriod` (in percent) that are strictly less than the current one, from 0 to 100; the current one is not
  * counted, and ties count as not less.
  * Both RSIs are the free `RsiRTIndicator` and smooth with Wilder's averages by default, as Connors RSI is usually
- * defined; a final `true` (`sma`) takes Cutler's simple averages, which the class used before. The window of the rates of change costs a pass
- * over it on every tick. 0 on the first price, 0 as the percent rank while the window holds one rate. 3, 2 and 100
- * when no argument is given.
+ * defined; a final `true` (`sma`) takes Cutler's simple averages, which slide over the period (`@qtsurfer/indicators`
+ * before 0.22.0 averaged them in blocks). The window of the rates of change costs a pass over it on every tick. 0 on
+ * the first price, 0 as the percent rank while the window holds one rate. 3, 2 and 100 when no argument is given.
  * A value that is not finite (NaN or an infinity) is left out: nothing is updated and the last value is returned. The
  * one-tick rate of change can overflow to an infinity when the last price is near zero; the rank only compares it, so it
  * stays in the window. The constructor throws a `RangeError` for `rsiPeriod` or `streakRsiPeriod` below 1 and for `rankPeriod`
